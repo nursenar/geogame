@@ -119,7 +119,6 @@ The Haversine formula uses a mean Earth radius of 6371 km to calculate spherical
 ## 8. AI-assisted learning
 ChatGPT was used during iterative design and implementation to explore game mechanics, generate and revise HTML/CSS/JavaScript, understand event handlers and closures, implement geographic polygons and Haversine distance calculations, and troubleshoot GitHub Pages deployment and browser caching. The project illustrates how these techniques can be combined into a browser-based Web GIS game.
 
-**AI interaction URL:** [INSERT YOUR CHATGPT SHARED CONVERSATION URL HERE]
 
 ## 9. Version control and deployment
 The project is hosted in the `nursenar/geogame` repository on the `main` branch. GitHub Pages publishes the root directory. The repository history includes the initial README, initial game upload and a subsequent game update. Several intermediate development iterations were performed locally rather than committed individually. The public game can be opened without installation; an internet connection is recommended for CDN libraries.
